@@ -1,0 +1,7 @@
+[
+  {"id": "u1", "name": "Asha Rao", "email": "asha.rao@example.com", "account_last4": "4821", "card_tier": "Platinum Debit"},
+  {"id": "u2", "name": "Ravi Kumar", "email": "ravi.kumar@example.com", "account_last4": "9134", "card_tier": "Signature Credit"},
+  {"id": "u3", "name": "Meera Nair", "email": "meera.nair@example.com", "account_last4": "2756", "card_tier": "Classic Debit"},
+  {"id": "u4", "name": "Vikram Reddy", "email": "vikram.reddy@example.com", "account_last4": "6048", "card_tier": "Coral Credit"},
+  {"id": "u5", "name": "Priya Sharma", "email": "priya.sharma@example.com", "account_last4": "3519", "card_tier": "Gold Debit"}
+]

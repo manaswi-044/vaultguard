@@ -1,0 +1,12 @@
+[
+  {
+    "dispute_id": "DSP-001",
+    "user_id": "u1",
+    "transaction_id": "TXN-102",
+    "merchant": "Unknown Online Store",
+    "amount": 900,
+    "reason": "Unauthorized transaction / customer did not make this payment",
+    "status": "OPEN",
+    "created_at": "2026-12-25T06:42:50+00:00"
+  }
+]
